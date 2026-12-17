@@ -183,7 +183,7 @@ This project is part of a complete AWS DevOps implementation.
 
 AWS DevOps Engineer | Kubernetes | CI/CD | Terraform | GitOps
 
-## GitHub: [patilpreet21](https://github.com/patilpreet21)  LinkedIn: [Preet Patil](https://www.linkedin.com/in/preet-patil/)
+## GitHub: [patilpreet21](https://github.com/patilpreet21)  |  LinkedIn: [Preet Patil](https://www.linkedin.com/in/preet-patil/)
 
 ---
 
